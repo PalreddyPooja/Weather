@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather App</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="header">
+      <h1>Hey there 👋</h1>
+      <p>Curious about the weather? Type a city below.</p>
+    </div>
+
+    <form id="form">
+      <input
+        id="query"
+        type="text"
+        placeholder="e.g. Hyderabad, Tokyo, London"
+      >
+
+      <button id="btn" type="submit">
+        Search
+      </button>
+    </form>
+
+    <div class="card" id="card">
+      <p>Your forecast will appear here ☁️</p>
+    </div>
+
+    <p class="footer">
+      Powered by Open-Meteo
+    </p>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
